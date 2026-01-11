@@ -1,0 +1,28 @@
+# Maven build output
+/target/
+target/
+
+# IntelliJ IDEA
+/.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Eclipse
+.project
+.classpath
+/.settings/
+/.factorypath
+
+# VS Code
+/.vscode/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Logs and crash dumps
+*.log
+hs_err_pid*
+replay_pid*
